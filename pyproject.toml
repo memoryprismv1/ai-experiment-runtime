@@ -12,6 +12,7 @@ dependencies = []
 
 [project.scripts]
 aier = "ai_experiment_runtime.cli:main"
+aier-independent = "ai_experiment_runtime.independent:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

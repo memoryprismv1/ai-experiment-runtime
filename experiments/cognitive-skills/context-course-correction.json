@@ -57,5 +57,8 @@
     }
   ],
   "trials_per_task": 2,
-  "random_seed": 20261113
+  "random_seed": 20261113,
+  "metadata": {
+    "skills_revision": "fc530b6815eead24aa8655cbbb4bfe0dd8c9f666"
+  }
 }

@@ -24,7 +24,7 @@ class CognitiveSkillSuiteTests(unittest.TestCase):
             with self.subTest(skill=skill_id):
                 experiment = load_experiment(path)
                 self.assertEqual(experiment.experiment_id, f"cognitive-{skill_id}")
-                self.assertEqual(len(experiment.tasks), 3)
+                self.assertEqual(len(experiment.tasks), 6 if skill_id == "context-course-correction" else 3)
                 self.assertEqual(experiment.trials_per_task, 2)
                 self.assertEqual({item.label for item in experiment.conditions}, {"A", "B"})
                 baseline = next(item for item in experiment.conditions if item.condition_id == "baseline")
